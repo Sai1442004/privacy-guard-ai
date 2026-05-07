@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#07111f] text-slate-100 font-sans antialiased;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer components {
+  .card {
+    @apply bg-slate-900/80 border border-slate-800 rounded-xl p-5;
+  }
+  .btn-primary {
+    @apply bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold
+           px-5 py-2.5 rounded-lg transition-all duration-200 disabled:opacity-40
+           disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply border border-slate-700 hover:border-slate-500 text-slate-300
+           hover:text-white px-4 py-2 rounded-lg transition-all duration-200;
+  }
+  .risk-badge-critical {
+    @apply bg-red-950/60 text-red-200 border border-red-800/60
+           px-3 py-1 rounded-full text-xs font-medium;
+  }
+  .risk-badge-high {
+    @apply bg-red-950/50 text-red-200 border border-red-800/50
+           px-3 py-1 rounded-full text-xs font-medium;
+  }
+  .risk-badge-medium {
+    @apply bg-amber-950/50 text-amber-200 border border-amber-800/50
+           px-3 py-1 rounded-full text-xs font-medium;
+  }
+  .risk-badge-low {
+    @apply bg-cyan-950/40 text-cyan-200 border border-cyan-800/40
+           px-3 py-1 rounded-full text-xs font-medium;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar       { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: #0f172a; }
+::-webkit-scrollbar-thumb  { background: #334155; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }

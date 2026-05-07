@@ -1,0 +1,28 @@
+# Privacy Guard AI – Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Web framework ──────────────────────────────────────────────
+flask==3.0.3
+flask-cors==4.0.1
+
+# ── Computer Vision ────────────────────────────────────────────
+opencv-python==4.9.0.80
+numpy==1.26.4
+Pillow==10.3.0
+
+# ── OCR engines ───────────────────────────────────────────────
+easyocr==1.7.1
+pytesseract==0.3.10
+
+# ── AI / Deep Learning (for MobileNetV2 training) ─────────────
+tensorflow==2.16.1      # CPU version is fine for inference
+# torch==2.3.0          # uncomment if you prefer PyTorch
+onnxruntime==1.17.3     # optimized CPU inference for exported MobileNetV2
+ultralytics==8.2.28     # YOLOv8n support for optional ROI/object detection
+
+# ── Utilities ─────────────────────────────────────────────────
+Werkzeug==3.0.3
+python-dotenv==1.0.1
+
+# ── Optional: PDF report generation ───────────────────────────
+# reportlab==4.1.0

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Flask uploads (never commit real images)
+backend/uploads/*
+backend/temp/*
+!backend/uploads/.gitkeep
+!backend/temp/.gitkeep
+
+# Trained models (too large for git — use Git LFS or DVC)
+trained_models/*.h5
+trained_models/*.pt
+trained_models/*.tflite
+
+# Dataset (user-provided, never commit)
+dataset/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Env files
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
